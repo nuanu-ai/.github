@@ -31,12 +31,11 @@ brew install nuanu-ai/tap/apn
 | Project | What it is |
 | --- | --- |
 | [Corpus](https://github.com/nuanu-ai/Corpus) | A self-hosted AI workspace for company documents and business data. Every answer points to its evidence. Public beta, Apache-2.0. |
+| [AI Hottell](https://github.com/nuanu-ai/ai-hottell-testing) | Self-hosted telemetry for a team that works with Claude Code and Codex: server, dashboard and macOS clients in Docker Compose. The guide is in Russian. MIT. |
+| [Fintech: How Money Moves](https://github.com/nuanu-ai/fintech-textbook-2026) | A textbook in 65 lessons on payments, cards, stablecoins and purchases made by AI agents, with exercises and primary sources. |
+| [VibeShield](https://github.com/nuanu-ai/vibeshield) | Security checks for a repository you did not read line by line: five scanners in a throwaway sandbox, then a short list of fixes, each with a prompt for a coding agent. Experimental. |
 | [Slatrix](https://github.com/nuanu-ai/slatrix) | A native macOS client for Matrix that works the way Slack does. Apache-2.0. |
 | [git-sight](https://github.com/nuanu-ai/git-sight) | A macOS app that shows the work coding agents left behind in every repository at once: uncommitted files, unpushed commits, stashes, worktrees. Read-only, MIT. |
-| [VibeShield](https://github.com/nuanu-ai/vibeshield) | Security checks for a repository you did not read line by line: five scanners in a throwaway sandbox, then a short list of fixes, each with a prompt for a coding agent. Experimental. |
-| [AI Hottell](https://github.com/nuanu-ai/ai-hottell-testing) | Self-hosted telemetry for a team that works with Claude Code and Codex: server, dashboard and macOS clients in Docker Compose. The guide is in Russian. MIT. |
-| [MagicBrowse](https://github.com/nuanu-ai/magicbrowse) | A browser automation runtime for AI agents: drives Chromium over CDP with a planner and navigator loop, plus exact click, type and fill steps. MIT. |
-| [Fintech: How Money Moves](https://github.com/nuanu-ai/fintech-textbook-2026) | A textbook in 65 lessons on payments, cards, stablecoins and purchases made by AI agents, with exercises and primary sources. |
 
 ## Also from the Lab
 
