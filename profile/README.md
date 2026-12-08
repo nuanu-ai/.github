@@ -1,19 +1,42 @@
-# Nuanu AI
+# Nuanu AI Lab
 
-## Immunity Core
+An AI-native R&D lab in Nuanu, Bali. We build products and infrastructure for a world where AI agents work, pay and make deals. This page lists what we publish as open source.
 
-The open-source detection core of Artificial Immunity, for one Mac where AI coding agents work. It checks dependencies against OSV and CISA data, judges program starts and new files with SigmaHQ and Elastic rules, says how bad and how sure each finding is, and says what it could not see. It reports and blocks nothing. Apple Silicon, macOS 15 or later, Rust, MIT.
+[Website](https://nuanu.ai) · [X](https://x.com/nuanuailab) · [LinkedIn](https://www.linkedin.com/company/nuanu-ai-lab) · [Telegram](https://t.me/nuanuailab)
 
-- Code: [nuanu-ai/immunity-core](https://github.com/nuanu-ai/immunity-core)
-- Website: [immunity.bot](https://immunity.bot)
-- Docs: [immunity.bot/docs](https://immunity.bot/docs/)
-- Build: `git clone https://github.com/nuanu-ai/immunity-core && cd immunity-core && ./build`
+## Start here
 
-## Agent Payment Node (APN)
+### [Immunity Core](https://github.com/nuanu-ai/immunity-core)
 
-Open-source, local-first payment runtime and MCP server for AI agents: x402 purchases, USDC and token transfers on EVM,
-Solana and TRON, bridges and swaps under limits the owner sets. Direct transfers wait for the owner's approval in a terminal.
+The open-source detection core of Artificial Immunity, for a Mac where AI coding agents work. It checks dependencies against OSV and CISA KEV, judges program starts and new files with SigmaHQ and Elastic rules, and says what it could not see. It reports and blocks nothing. Rust, MIT.
 
-- Code: [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node)
-- Website: [agentpaymentnode.com](https://agentpaymentnode.com)
-- Install: `brew install nuanu-ai/tap/apn`
+```sh
+git clone https://github.com/nuanu-ai/immunity-core && cd immunity-core && ./build
+```
+
+[Website](https://immunity.bot) · [Docs](https://immunity.bot/docs/) · [Signed builds of the Mac app](https://github.com/nuanu-ai/immunity-releases/releases/latest)
+
+### [Agent Payment Node (APN)](https://github.com/nuanu-ai/agent-payment-node)
+
+A local-first payment runtime and MCP server for AI agents: x402 purchases and USDC transfers on EVM, Solana and TRON, under limits the owner sets. Direct transfers wait for the owner's approval in a terminal. TypeScript, MIT.
+
+```sh
+brew install nuanu-ai/tap/apn
+```
+
+[Website](https://agentpaymentnode.com) · [Docs](https://github.com/nuanu-ai/agent-payment-node/blob/main/docs/README.md) · [Releases](https://github.com/nuanu-ai/agent-payment-node/releases)
+
+## More open source
+
+| Project | What it is |
+| --- | --- |
+| [Corpus](https://github.com/nuanu-ai/Corpus) | A self-hosted AI workspace for company documents and business data. Every answer points to its evidence. Public beta, Apache-2.0. |
+| [Slatrix](https://github.com/nuanu-ai/slatrix) | A native macOS client for Matrix that works the way Slack does. Apache-2.0. |
+| [git-sight](https://github.com/nuanu-ai/git-sight) | A macOS app that shows the work coding agents left behind in every repository at once: uncommitted files, unpushed commits, stashes, worktrees. Read-only, MIT. |
+| [Fintech: How Money Moves](https://github.com/nuanu-ai/fintech-textbook-2026) | A textbook in 65 lessons on payments, cards, stablecoins and purchases made by AI agents, with exercises and primary sources. |
+
+## Working with us
+
+- **Found a vulnerability?** Report it privately: open the Security tab of the repository and choose "Report a vulnerability". Please do not open a public issue for it.
+- **Found a bug or have an idea?** Open an issue in the repository it concerns. Each project's `CONTRIBUTING.md` says how changes are accepted.
+- **Want to build with the Lab?** Start at [nuanu.ai](https://nuanu.ai).
